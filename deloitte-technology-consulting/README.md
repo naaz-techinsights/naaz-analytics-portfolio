@@ -16,7 +16,20 @@ Completed Deloitte's Technology Consulting virtual job simulation, gaining pract
 - Professional communication
 
 ## Tasks and Deliverables
-Details and supporting work will be added here.
+### Deloitte Daikibo Telemetry Downtime Analysis
+
+**Platform:** Deloitte Forage  
+**Visualisation Tool:** Tableau Public
+
+**Interactive Dashboard:** [View Tableau Dashboard](https://public.tableau.com:9443/views/Deloitte_Daikibo_Telemetry_Dashboard_17940421093990/DaikiboTelemetryDowntimeAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
+**Analysis performed:**
+- Compared downtime across four factories.
+- Analysed downtime by device type.
+- Identified Daikibo Factory Seiko as the highest downtime contributor (approximately 480 unhealthy records).
+- Identified LaserWelder as the leading device type.
+
+**Key finding:** The dashboard highlights a significant concentration of downtime in the Seiko factory and LaserWelder device category.
 
 ## Key Learnings
 To be updated with the specific tasks completed and lessons learned.
