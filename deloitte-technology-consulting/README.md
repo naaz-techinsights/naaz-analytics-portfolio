@@ -32,7 +32,11 @@ Completed Deloitte's Technology Consulting virtual job simulation, gaining pract
 **Key finding:** The dashboard highlights a significant concentration of downtime in the Seiko factory and LaserWelder device category.
 
 ## Key Learnings
-To be updated with the specific tasks completed and lessons learned.
+ Used Tableau to build visualisations for operational downtime analysis.
+- Compared performance across factories and equipment categories.
+- Identified high-downtime areas for further investigation.
+- Translated operational data into business insights.
+- Improved dashboard presentation and analytical storytelling.
 
 ## Dashboard Preview
 
