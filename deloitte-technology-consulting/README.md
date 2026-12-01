@@ -33,3 +33,7 @@ Completed Deloitte's Technology Consulting virtual job simulation, gaining pract
 
 ## Key Learnings
 To be updated with the specific tasks completed and lessons learned.
+
+## Dashboard Preview
+
+![Daikibo Downtime Dashboard](daikibo-downtime-dashboard.png)
