@@ -39,7 +39,7 @@ Welcome to my Data Analytics portfolio! This repository showcases my projects in
 ![Retail Sales Dashboard](dashboard_screenshot.png.png)
 
 **Project Files:** [Download Excel Dashboard](2025_Sales_Performance_Dashboard.xlsx)
-
+ 
 ---
 
 ### 2. Daikibo Telemetry Downtime Analysis
