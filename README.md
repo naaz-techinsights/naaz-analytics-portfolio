@@ -36,7 +36,7 @@ Welcome to my Data Analytics portfolio! This repository showcases my projects in
 
 **Dashboard Preview**
 
-![Retail Sales Dashboard](dashboard_screenshot.png)
+![Retail Sales Dashboard](dashboard_screenshot.png.png)
 
 **Project Files:** [Download Excel Dashboard](2025_Sales_Performance_Dashboard.xlsx)
 
